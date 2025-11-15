@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "macropad12")(type "KiCad")(uri "${KIPRJMOD}/3rd_parties_libraries/macropad12.kicad_sym")(options "")(descr ""))
+  (lib (name "Library")(type "KiCad")(uri "${KICAD_ROOT}/projects/macropad12-rework/source_files/3rd_parties_libraries/Library.kicad_sym")(options "")(descr ""))
+)

@@ -1,0 +1,233 @@
+(footprint "BM02BSRSSTBLFSN"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "BM02B-SRSS-TB(LF)(SN)-3")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at 0 -0.387 0)
+		(layer "F.SilkS")
+		(uuid "3ad980af-bbe3-46d5-b71f-b21b0cab1cec")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "BM02BSRSSTBLFSN"
+		(at 0 -0.387 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "eaf3dbeb-6838-4500-9ff3-5f54c103bf9c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d0b540b2-2085-4208-ad5f-baf0cd8c10de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed983628-d589-4224-8a5f-29d80bfd20cc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2 -1.062)
+		(end -2 -0.437)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9640fa93-f1df-4a46-89a8-97424cd0787e")
+	)
+	(fp_line
+		(start -1.3 -1.062)
+		(end -2 -1.062)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b5c00675-6407-4cb2-a059-ae1b57afe23b")
+	)
+	(fp_line
+		(start -0.7 1.838)
+		(end 0.9 1.838)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dcbac403-f37d-4444-a858-624482aa63f9")
+	)
+	(fp_line
+		(start 1.3 -1.062)
+		(end 2 -1.062)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8bc1057-c3c0-40a6-9f5f-60dd103afa1a")
+	)
+	(fp_line
+		(start 2 -1.062)
+		(end 2 -0.437)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e4dd6b8c-9490-4e40-ad81-b847067f37b0")
+	)
+	(fp_line
+		(start -3.4 -3.612)
+		(end 3.4 -3.612)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "337281fb-76ed-459d-875c-a9c406626fc2")
+	)
+	(fp_line
+		(start -3.4 2.838)
+		(end -3.4 -3.612)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "06e71808-cf8b-43a3-9d42-62e60b78e39c")
+	)
+	(fp_line
+		(start 3.4 -3.612)
+		(end 3.4 2.838)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1bde53e-8d19-4aa2-a2c1-588b66bb8546")
+	)
+	(fp_line
+		(start 3.4 2.838)
+		(end -3.4 2.838)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d9258795-b809-4218-9418-ca5ea01694b1")
+	)
+	(fp_line
+		(start -2 -1.062)
+		(end 2 -1.062)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f1b8262c-7eee-4486-9ad9-3a299b9c0430")
+	)
+	(fp_line
+		(start -2 1.838)
+		(end -2 -1.062)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "87cd5ac0-7f7f-4079-b5de-1a015d928a53")
+	)
+	(fp_line
+		(start 2 -1.062)
+		(end 2 1.838)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3c1aab26-c3d3-43d1-93ba-467258b42088")
+	)
+	(fp_line
+		(start 2 1.838)
+		(end -2 1.838)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ce222aa2-f6cc-43e5-87c8-8361a9fa049f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.387 0)
+		(layer "F.Fab")
+		(uuid "def78dc2-1de0-457c-9b3b-b4bcdd6df1b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.5 -1.837)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dc2e9868-d307-46b5-b44a-1faadff6c4c8")
+	)
+	(pad "2" smd rect
+		(at 0.5 -1.837)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b88b1bec-a97a-44a7-8428-6153d95a3c13")
+	)
+	(pad "MP1" smd rect
+		(at -1.8 0.688)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9af72bcd-e2e9-4dab-8874-9668cd8326f3")
+	)
+	(pad "MP2" smd rect
+		(at 1.8 0.688)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0267f2cd-650f-469e-bedd-67209e803a1c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3rd_parties_libraries/macropad12.3dshapes/BM02B-SRSS-TB_LF__SN_.stp"
+		(offset
+			(xyz 1 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -180)
+		)
+	)
+)

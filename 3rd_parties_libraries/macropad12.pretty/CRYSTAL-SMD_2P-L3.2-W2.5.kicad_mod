@@ -1,0 +1,119 @@
+(footprint "CRYSTAL-SMD_2P-L3.2-W2.5"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "c9917beb-a311-40e2-a41e-e2db332f5709")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CRYSTAL-SMD_2P-L3.2-W2.5"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "1e5c7095-95cd-4d56-8760-072ee382c650")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81ac9899-2964-4721-942c-047547bf2ab1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97411608-087b-4879-bfd0-53f398af2a71")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start 1.66 -1.52)
+		(end -1.65 -1.52)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "127b2fde-9bdb-416a-a4af-9bc409b7a956")
+	)
+	(fp_line
+		(start 1.66 1.52)
+		(end -1.65 1.52)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5d1a9a6-0dac-4f5a-9324-7d77e59690d1")
+	)
+	(fp_circle
+		(center 1.6 -1.25)
+		(end 1.63 -1.25)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "302f9522-513c-4ba6-bb50-73b54cffb6a3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "02419a5f-37e3-41d2-bac5-ed2a29dabdb2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0.95 0)
+		(size 1.5 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7cd706e7-cb32-422e-8fa9-c87adf5bc44e")
+	)
+	(pad "2" smd rect
+		(at -0.95 0)
+		(size 1.5 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5da45539-9169-4b78-bdcd-c7d53ec843af")
+	)
+	(embedded_fonts no)
+	(model "${MACROPAD12}/CRYSTAL-SMD_2P-L3.2-W2.5.step"
+		(offset
+			(xyz 0 -0 -0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,119 @@
+(footprint "IND-SMD_L5.7-W5.7_CDRH5D28NP"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "3fda8774-c54b-48ea-b92a-c1cca9123144")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IND-SMD_L5.7-W5.7_CDRH5D28NP"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "31690526-ecd7-4519-9b49-0998216a919c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d874c5a8-e303-4e41-9ed1-387c6ef4bfa7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e3f3ad2-5b46-4004-b06d-75ef71d31829")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.85 -3.4)
+		(end 2.85 -3.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "71203001-a529-4b30-b334-3788ce390243")
+	)
+	(fp_line
+		(start -2.85 3.4)
+		(end 2.85 3.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70a02c43-4487-4101-8569-0cbc9888d970")
+	)
+	(fp_circle
+		(center -2.85 2.85)
+		(end -2.82 2.85)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "065dadab-4eae-4f65-8f12-c61aaf20ffe5")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c8e49228-9fde-4d86-bb6c-9810af4765ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.07 0 90)
+		(size 6.3 2.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bb9e4531-cf7f-4de8-a7af-fa3b4018f1f0")
+	)
+	(pad "2" smd rect
+		(at 2.07 0 90)
+		(size 6.3 2.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0bdc5909-2622-49d9-bf3b-52fa2ff73c7d")
+	)
+	(embedded_fonts no)
+	(model "${MACROPAD12}/IND-SMD_L5.7-W5.7-H3.0_CDRH5D28NP.step"
+		(offset
+			(xyz 0 0 -0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
